@@ -6,6 +6,7 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Episodes
 
+- [Two magnificent vocalists light up the world! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/two-magnificent-vocalists-light-up-the-world/): 2026-12-01
 - [Two of Jazz’s Greatest Brass Players | Wycliffe Gordon & Terell Stafford - Live From Emmet's Place Vol. 147 (2026)](https://www.sambenediktson.com/emmetsplace/episodes/vol-147/): 2026-11-24
 - [Brahm Sasner | 2027 American Piano Awards - Premiere Series](https://www.sambenediktson.com/emmetsplace/episodes/brahm-sasner-2027-american-piano-awards-premiere-series/): 2026-11-17
 - [The Voice of a Generation: Vuyo Sotashe (2026)](https://www.sambenediktson.com/emmetsplace/episodes/the-voice-of-a-generation-vuyo-sotashe/): 2026-11-10
@@ -279,14 +280,14 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Musicians
 
-- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 238 episodes
+- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 239 episodes
 - [Kyle Poole](https://www.sambenediktson.com/emmetsplace/musicians/kyle-poole/): 140 episodes
 - [Russell Hall](https://www.sambenediktson.com/emmetsplace/musicians/russell-hall/): 104 episodes
-- [Philip Norris](https://www.sambenediktson.com/emmetsplace/musicians/philip-norris/): 60 episodes
+- [Philip Norris](https://www.sambenediktson.com/emmetsplace/musicians/philip-norris/): 61 episodes
 - [Joe Farnsworth](https://www.sambenediktson.com/emmetsplace/musicians/joe-farnsworth/): 44 episodes
 - [Yasushi Nakamura](https://www.sambenediktson.com/emmetsplace/musicians/yasushi-nakamura/): 33 episodes
 - [Patrick Bartley](https://www.sambenediktson.com/emmetsplace/musicians/patrick-bartley/): 17 episodes
-- [Benny Benack III](https://www.sambenediktson.com/emmetsplace/musicians/benny-benack-iii/): 14 episodes
+- [Benny Benack III](https://www.sambenediktson.com/emmetsplace/musicians/benny-benack-iii/): 15 episodes
 - [Tivon Pennicott](https://www.sambenediktson.com/emmetsplace/musicians/tivon-pennicott/): 14 episodes
 - [Bruce Harris](https://www.sambenediktson.com/emmetsplace/musicians/bruce-harris/): 13 episodes
 - [Reuben Rogers](https://www.sambenediktson.com/emmetsplace/musicians/reuben-rogers/): 13 episodes
@@ -296,8 +297,8 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Houston Person](https://www.sambenediktson.com/emmetsplace/musicians/houston-person/): 8 episodes
 - [Joey Ranieri](https://www.sambenediktson.com/emmetsplace/musicians/joey-ranieri/): 8 episodes
 - [Sean Jones](https://www.sambenediktson.com/emmetsplace/musicians/sean-jones/): 8 episodes
+- [Vuyo Sotashe](https://www.sambenediktson.com/emmetsplace/musicians/vuyo-sotashe/): 7 episodes
 - [Herlin Riley](https://www.sambenediktson.com/emmetsplace/musicians/herlin-riley/): 6 episodes
-- [Vuyo Sotashe](https://www.sambenediktson.com/emmetsplace/musicians/vuyo-sotashe/): 6 episodes
 - [Bryan Carter](https://www.sambenediktson.com/emmetsplace/musicians/bryan-carter/): 5 episodes
 - [Jeremy Pelt](https://www.sambenediktson.com/emmetsplace/musicians/jeremy-pelt/): 5 episodes
 - [Lucy Yeghiazaryan](https://www.sambenediktson.com/emmetsplace/musicians/lucy-yeghiazaryan/): 5 episodes
@@ -315,12 +316,14 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Georgia Heers](https://www.sambenediktson.com/emmetsplace/musicians/georgia-heers/): 3 episodes
 - [Giveton Gelin](https://www.sambenediktson.com/emmetsplace/musicians/giveton-gelin/): 3 episodes
 - [Godwin Louis](https://www.sambenediktson.com/emmetsplace/musicians/godwin-louis/): 3 episodes
+- [Hank Allen-Barfield](https://www.sambenediktson.com/emmetsplace/musicians/hank-allen-barfield/): 3 episodes
 - [Jerry Weldon](https://www.sambenediktson.com/emmetsplace/musicians/jerry-weldon/): 3 episodes
 - [Joy Brown](https://www.sambenediktson.com/emmetsplace/musicians/joy-brown/): 3 episodes
 - [Mary Stallings](https://www.sambenediktson.com/emmetsplace/musicians/mary-stallings/): 3 episodes
 - [Nicholas Payton](https://www.sambenediktson.com/emmetsplace/musicians/nicholas-payton/): 3 episodes
 - [Pedro Segundo](https://www.sambenediktson.com/emmetsplace/musicians/pedro-segundo/): 3 episodes
 - [Shelly Berg](https://www.sambenediktson.com/emmetsplace/musicians/shelly-berg/): 3 episodes
+- [Stella Cole](https://www.sambenediktson.com/emmetsplace/musicians/stella-cole/): 3 episodes
 - [Tootie Heath](https://www.sambenediktson.com/emmetsplace/musicians/tootie-heath/): 3 episodes
 - [Tyreek McDole](https://www.sambenediktson.com/emmetsplace/musicians/tyreek-mcdole/): 3 episodes
 - [Veronica Swift](https://www.sambenediktson.com/emmetsplace/musicians/veronica-swift/): 3 episodes
@@ -337,7 +340,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Evan Christopher](https://www.sambenediktson.com/emmetsplace/musicians/evan-christopher/): 2 episodes
 - [Gabrielle Cavassa](https://www.sambenediktson.com/emmetsplace/musicians/gabrielle-cavassa/): 2 episodes
 - [Grant Stewart](https://www.sambenediktson.com/emmetsplace/musicians/grant-stewart/): 2 episodes
-- [Hank Allen-Barfield](https://www.sambenediktson.com/emmetsplace/musicians/hank-allen-barfield/): 2 episodes
 - [Joe Dyson](https://www.sambenediktson.com/emmetsplace/musicians/joe-dyson/): 2 episodes
 - [Joe Magnarelli](https://www.sambenediktson.com/emmetsplace/musicians/joe-magnarelli/): 2 episodes
 - [Jon-Erik Kellso](https://www.sambenediktson.com/emmetsplace/musicians/jon-erik-kellso/): 2 episodes
@@ -351,7 +353,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Ricardo Toscano](https://www.sambenediktson.com/emmetsplace/musicians/ricardo-toscano/): 2 episodes
 - [Saniyyah](https://www.sambenediktson.com/emmetsplace/musicians/saniyyah/): 2 episodes
 - [Sarah Hanahan](https://www.sambenediktson.com/emmetsplace/musicians/sarah-hanahan/): 2 episodes
-- [Stella Cole](https://www.sambenediktson.com/emmetsplace/musicians/stella-cole/): 2 episodes
 - [TJ Reddick](https://www.sambenediktson.com/emmetsplace/musicians/tj-reddick/): 2 episodes
 - [Yotam Silberstein](https://www.sambenediktson.com/emmetsplace/musicians/yotam-silberstein/): 2 episodes
 - [Adrian Cunningham](https://www.sambenediktson.com/emmetsplace/musicians/adrian-cunningham/): 1 episode
