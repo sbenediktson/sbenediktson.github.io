@@ -6,6 +6,7 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Episodes
 
+- [Emmet’s Place Xmas with the Baylors!!! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/emmet-s-place-xmas-with-the-baylors/): 2026-12-15
 - [The Chris Botti Episode | John Splithoff, Shoshana Bean & Patrick Bartley - Live From Emmet's Place Vol. 148 (2026)](https://www.sambenediktson.com/emmetsplace/episodes/vol-148/): 2026-12-08
 - [Two magnificent vocalists light up the world! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/two-magnificent-vocalists-light-up-the-world/): 2026-12-01
 - [Two of Jazz’s Greatest Brass Players | Wycliffe Gordon & Terell Stafford - Live From Emmet's Place Vol. 147 (2026)](https://www.sambenediktson.com/emmetsplace/episodes/vol-147/): 2026-11-24
@@ -281,7 +282,7 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Musicians
 
-- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 239 episodes
+- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 240 episodes
 - [Kyle Poole](https://www.sambenediktson.com/emmetsplace/musicians/kyle-poole/): 140 episodes
 - [Russell Hall](https://www.sambenediktson.com/emmetsplace/musicians/russell-hall/): 104 episodes
 - [Philip Norris](https://www.sambenediktson.com/emmetsplace/musicians/philip-norris/): 61 episodes
@@ -339,19 +340,24 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Dan Wilson](https://www.sambenediktson.com/emmetsplace/musicians/dan-wilson/): 2 episodes
 - [Ekep Nkwelle](https://www.sambenediktson.com/emmetsplace/musicians/ekep-nkwelle/): 2 episodes
 - [Evan Christopher](https://www.sambenediktson.com/emmetsplace/musicians/evan-christopher/): 2 episodes
+- [Freddie Hendrix](https://www.sambenediktson.com/emmetsplace/musicians/freddie-hendrix/): 2 episodes
 - [Gabrielle Cavassa](https://www.sambenediktson.com/emmetsplace/musicians/gabrielle-cavassa/): 2 episodes
 - [Grant Stewart](https://www.sambenediktson.com/emmetsplace/musicians/grant-stewart/): 2 episodes
+- [Jean Baylor](https://www.sambenediktson.com/emmetsplace/musicians/jean-baylor/): 2 episodes
 - [Joe Dyson](https://www.sambenediktson.com/emmetsplace/musicians/joe-dyson/): 2 episodes
 - [Joe Magnarelli](https://www.sambenediktson.com/emmetsplace/musicians/joe-magnarelli/): 2 episodes
 - [Jon-Erik Kellso](https://www.sambenediktson.com/emmetsplace/musicians/jon-erik-kellso/): 2 episodes
 - [Julius Rodriguez](https://www.sambenediktson.com/emmetsplace/musicians/julius-rodriguez/): 2 episodes
+- [Keith Loftis](https://www.sambenediktson.com/emmetsplace/musicians/keith-loftis/): 2 episodes
 - [Lars Frank](https://www.sambenediktson.com/emmetsplace/musicians/lars-frank/): 2 episodes
 - [Leo Larratt](https://www.sambenediktson.com/emmetsplace/musicians/leo-larratt/): 2 episodes
+- [Marcus Baylor](https://www.sambenediktson.com/emmetsplace/musicians/marcus-baylor/): 2 episodes
 - [Mark Whitfield](https://www.sambenediktson.com/emmetsplace/musicians/mark-whitfield/): 2 episodes
 - [Nicole Glover](https://www.sambenediktson.com/emmetsplace/musicians/nicole-glover/): 2 episodes
 - [Ola Kvernberg](https://www.sambenediktson.com/emmetsplace/musicians/ola-kvernberg/): 2 episodes
 - [Peter Bernstein](https://www.sambenediktson.com/emmetsplace/musicians/peter-bernstein/): 2 episodes
 - [Ricardo Toscano](https://www.sambenediktson.com/emmetsplace/musicians/ricardo-toscano/): 2 episodes
+- [Richie Goods](https://www.sambenediktson.com/emmetsplace/musicians/richie-goods/): 2 episodes
 - [Saniyyah](https://www.sambenediktson.com/emmetsplace/musicians/saniyyah/): 2 episodes
 - [Sarah Hanahan](https://www.sambenediktson.com/emmetsplace/musicians/sarah-hanahan/): 2 episodes
 - [TJ Reddick](https://www.sambenediktson.com/emmetsplace/musicians/tj-reddick/): 2 episodes
@@ -396,7 +402,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Eric Alexander](https://www.sambenediktson.com/emmetsplace/musicians/eric-alexander/): 1 episode
 - [Fabien Mary](https://www.sambenediktson.com/emmetsplace/musicians/fabien-mary/): 1 episode
 - [Frank Lacy](https://www.sambenediktson.com/emmetsplace/musicians/frank-lacy/): 1 episode
-- [Freddie Hendrix](https://www.sambenediktson.com/emmetsplace/musicians/freddie-hendrix/): 1 episode
 - [Gilad Hekselman](https://www.sambenediktson.com/emmetsplace/musicians/gilad-hekselman/): 1 episode
 - [Harry Allen](https://www.sambenediktson.com/emmetsplace/musicians/harry-allen/): 1 episode
 - [Igor Butman](https://www.sambenediktson.com/emmetsplace/musicians/igor-butman/): 1 episode
@@ -404,7 +409,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Jacob Scesney](https://www.sambenediktson.com/emmetsplace/musicians/jacob-scesney/): 1 episode
 - [James Morrison](https://www.sambenediktson.com/emmetsplace/musicians/james-morrison/): 1 episode
 - [Jazzmeia Horn](https://www.sambenediktson.com/emmetsplace/musicians/jazzmeia-horn/): 1 episode
-- [Jean Baylor](https://www.sambenediktson.com/emmetsplace/musicians/jean-baylor/): 1 episode
 - [Jeff Lederer](https://www.sambenediktson.com/emmetsplace/musicians/jeff-lederer/): 1 episode
 - [Jeffery Miller](https://www.sambenediktson.com/emmetsplace/musicians/jeffery-miller/): 1 episode
 - [Joe Lovano](https://www.sambenediktson.com/emmetsplace/musicians/joe-lovano/): 1 episode
@@ -415,7 +419,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Jorge Luis Pacheco](https://www.sambenediktson.com/emmetsplace/musicians/jorge-luis-pacheco/): 1 episode
 - [Josh Evans](https://www.sambenediktson.com/emmetsplace/musicians/josh-evans/): 1 episode
 - [Justin Robinson](https://www.sambenediktson.com/emmetsplace/musicians/justin-robinson/): 1 episode
-- [Keith Loftis](https://www.sambenediktson.com/emmetsplace/musicians/keith-loftis/): 1 episode
 - [Ken Peplowski](https://www.sambenediktson.com/emmetsplace/musicians/ken-peplowski/): 1 episode
 - [Kurt Rosenwinkel](https://www.sambenediktson.com/emmetsplace/musicians/kurt-rosenwinkel/): 1 episode
 - [Kush Abadey](https://www.sambenediktson.com/emmetsplace/musicians/kush-abadey/): 1 episode
@@ -428,7 +431,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Luca Filastro](https://www.sambenediktson.com/emmetsplace/musicians/luca-filastro/): 1 episode
 - [Lucas Pino](https://www.sambenediktson.com/emmetsplace/musicians/lucas-pino/): 1 episode
 - [Mar Vilaseca](https://www.sambenediktson.com/emmetsplace/musicians/mar-vilaseca/): 1 episode
-- [Marcus Baylor](https://www.sambenediktson.com/emmetsplace/musicians/marcus-baylor/): 1 episode
 - [Marcus Printup](https://www.sambenediktson.com/emmetsplace/musicians/marcus-printup/): 1 episode
 - [Marcus Strickland](https://www.sambenediktson.com/emmetsplace/musicians/marcus-strickland/): 1 episode
 - [Mariel Bildsten](https://www.sambenediktson.com/emmetsplace/musicians/mariel-bildsten/): 1 episode
@@ -458,7 +460,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Rashaan Salaam](https://www.sambenediktson.com/emmetsplace/musicians/rashaan-salaam/): 1 episode
 - [Regina Carter](https://www.sambenediktson.com/emmetsplace/musicians/regina-carter/): 1 episode
 - [Richard Cortez](https://www.sambenediktson.com/emmetsplace/musicians/richard-cortez/): 1 episode
-- [Richie Goods](https://www.sambenediktson.com/emmetsplace/musicians/richie-goods/): 1 episode
 - [Ron Carter](https://www.sambenediktson.com/emmetsplace/musicians/ron-carter/): 1 episode
 - [Roxy Coss](https://www.sambenediktson.com/emmetsplace/musicians/roxy-coss/): 1 episode
 - [Rudresh Mahanthappa](https://www.sambenediktson.com/emmetsplace/musicians/rudresh-mahanthappa/): 1 episode
