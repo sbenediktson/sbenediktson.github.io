@@ -6,6 +6,7 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Episodes
 
+- [The Holiday Special with Warren Wolf!! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/the-holiday-special-with-warren-wolf/): 2026-12-22
 - [Emmet’s Place Xmas with the Baylors!!! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/emmet-s-place-xmas-with-the-baylors/): 2026-12-15
 - [The Chris Botti Episode | John Splithoff, Shoshana Bean & Patrick Bartley - Live From Emmet's Place Vol. 148 (2026)](https://www.sambenediktson.com/emmetsplace/episodes/vol-148/): 2026-12-08
 - [Two magnificent vocalists light up the world! (2026)](https://www.sambenediktson.com/emmetsplace/episodes/two-magnificent-vocalists-light-up-the-world/): 2026-12-01
@@ -282,9 +283,9 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 
 ## Musicians
 
-- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 241 episodes
-- [Kyle Poole](https://www.sambenediktson.com/emmetsplace/musicians/kyle-poole/): 141 episodes
-- [Russell Hall](https://www.sambenediktson.com/emmetsplace/musicians/russell-hall/): 103 episodes
+- [Emmet Cohen](https://www.sambenediktson.com/emmetsplace/musicians/emmet-cohen/): 242 episodes
+- [Kyle Poole](https://www.sambenediktson.com/emmetsplace/musicians/kyle-poole/): 142 episodes
+- [Russell Hall](https://www.sambenediktson.com/emmetsplace/musicians/russell-hall/): 104 episodes
 - [Philip Norris](https://www.sambenediktson.com/emmetsplace/musicians/philip-norris/): 61 episodes
 - [Joe Farnsworth](https://www.sambenediktson.com/emmetsplace/musicians/joe-farnsworth/): 44 episodes
 - [Yasushi Nakamura](https://www.sambenediktson.com/emmetsplace/musicians/yasushi-nakamura/): 33 episodes
@@ -362,6 +363,7 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Saniyyah](https://www.sambenediktson.com/emmetsplace/musicians/saniyyah/): 2 episodes
 - [Sarah Hanahan](https://www.sambenediktson.com/emmetsplace/musicians/sarah-hanahan/): 2 episodes
 - [TJ Reddick](https://www.sambenediktson.com/emmetsplace/musicians/tj-reddick/): 2 episodes
+- [Warren Wolf](https://www.sambenediktson.com/emmetsplace/musicians/warren-wolf/): 2 episodes
 - [Yotam Silberstein](https://www.sambenediktson.com/emmetsplace/musicians/yotam-silberstein/): 2 episodes
 - [Adrian Cunningham](https://www.sambenediktson.com/emmetsplace/musicians/adrian-cunningham/): 1 episode
 - [Ahmad Johnson](https://www.sambenediktson.com/emmetsplace/musicians/ahmad-johnson/): 1 episode
@@ -487,7 +489,6 @@ Sitemap: https://www.sambenediktson.com/emmetsplace/sitemap.xml
 - [Vincent Herring](https://www.sambenediktson.com/emmetsplace/musicians/vincent-herring/): 1 episode
 - [Wallace Roney Jr.](https://www.sambenediktson.com/emmetsplace/musicians/wallace-roney-jr/): 1 episode
 - [Warren Vache](https://www.sambenediktson.com/emmetsplace/musicians/warren-vache/): 1 episode
-- [Warren Wolf](https://www.sambenediktson.com/emmetsplace/musicians/warren-wolf/): 1 episode
 - [Wayne Tucker](https://www.sambenediktson.com/emmetsplace/musicians/wayne-tucker/): 1 episode
 - [Winard Harper](https://www.sambenediktson.com/emmetsplace/musicians/winard-harper/): 1 episode
 - [Wycliffe Gordon](https://www.sambenediktson.com/emmetsplace/musicians/wycliffe-gordon/): 1 episode
